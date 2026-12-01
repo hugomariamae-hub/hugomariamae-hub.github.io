@@ -1,0 +1,1 @@
+Extract this ZIP. Upload all files directly into the root of your GitHub repository (not the ZIP itself). Enable GitHub Pages from main / (root). Review public photos and PDFs before publishing. All asset paths are flat.
